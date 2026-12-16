@@ -40,7 +40,7 @@ p, li { color: var(--ink); }
 .lang { border-top: 4px solid var(--ink); margin-top: 48px; padding-top: 8px; }
 .lang-label { font-size: 13px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: var(--muted); }
 .yt-badge { display: inline-block; margin: 8px 0 4px; }
-.yt-badge img { height: 40px; width: auto; display: block; }
+.yt-badge img { height: 110px; margin-left: -18px; width: auto; display: block; }
 a { color: #0a58ca; }
 footer.site { border-top: 1px solid var(--line); padding: 24px; text-align: center; font-size: 14px; color: var(--muted); }
 footer.site a { color: var(--muted); margin: 0 8px; }
